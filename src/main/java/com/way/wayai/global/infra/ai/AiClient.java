@@ -1,5 +1,9 @@
 package com.way.wayai.global.infra.ai;
 
+import java.util.Map;
+
 public interface AiClient {
-    String generateReply(String userMessage);
+
+    Map<String, Object> predictWeight(long userId, double weightKg);
+
 }
